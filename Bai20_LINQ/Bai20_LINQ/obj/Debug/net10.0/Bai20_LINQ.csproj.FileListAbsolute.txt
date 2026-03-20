@@ -1,0 +1,14 @@
+D:\Bai20_LINQ\Bai20_LINQ\bin\Debug\net10.0\Bai20_LINQ.exe
+D:\Bai20_LINQ\Bai20_LINQ\bin\Debug\net10.0\Bai20_LINQ.deps.json
+D:\Bai20_LINQ\Bai20_LINQ\bin\Debug\net10.0\Bai20_LINQ.runtimeconfig.json
+D:\Bai20_LINQ\Bai20_LINQ\bin\Debug\net10.0\Bai20_LINQ.dll
+D:\Bai20_LINQ\Bai20_LINQ\bin\Debug\net10.0\Bai20_LINQ.pdb
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.AssemblyInfoInputs.cache
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.AssemblyInfo.cs
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.csproj.CoreCompileInputs.cache
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.dll
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\refint\Bai20_LINQ.dll
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.pdb
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\Bai20_LINQ.genruntimeconfig.cache
+D:\Bai20_LINQ\Bai20_LINQ\obj\Debug\net10.0\ref\Bai20_LINQ.dll
