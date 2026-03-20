@@ -1,0 +1,14 @@
+D:\Bai5_LINQ\Bai5_LINQ\bin\Debug\net10.0\Bai5_LINQ.exe
+D:\Bai5_LINQ\Bai5_LINQ\bin\Debug\net10.0\Bai5_LINQ.deps.json
+D:\Bai5_LINQ\Bai5_LINQ\bin\Debug\net10.0\Bai5_LINQ.runtimeconfig.json
+D:\Bai5_LINQ\Bai5_LINQ\bin\Debug\net10.0\Bai5_LINQ.dll
+D:\Bai5_LINQ\Bai5_LINQ\bin\Debug\net10.0\Bai5_LINQ.pdb
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.AssemblyInfoInputs.cache
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.AssemblyInfo.cs
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.csproj.CoreCompileInputs.cache
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.dll
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\refint\Bai5_LINQ.dll
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.pdb
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\Bai5_LINQ.genruntimeconfig.cache
+D:\Bai5_LINQ\Bai5_LINQ\obj\Debug\net10.0\ref\Bai5_LINQ.dll
